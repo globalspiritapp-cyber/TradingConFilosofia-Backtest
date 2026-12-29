@@ -1,0 +1,1 @@
+# TradingConFilosofia-Backtest
